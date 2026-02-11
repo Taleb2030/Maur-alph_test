@@ -4,8 +4,6 @@ import { useTranslation } from 'react-i18next';
 import { ArrowRight, Layout, Monitor, Database, Wrench, Sparkles } from 'lucide-react';
 import { IMAGES } from '../constants';
 
-import logo from '../assets/logo.png';
-
 const Home: React.FC = () => {
   const { t } = useTranslation();
   const [isVisible, setIsVisible] = useState<Record<string, boolean>>({ hero: true });
@@ -49,100 +47,71 @@ const Home: React.FC = () => {
 
   return (
     <>
-      {/* Hero Section */}
+      {/* Hero Section - BG image */}
       <section
         id="hero"
-        className="relative min-h-[90vh] flex items-center overflow-hidden bg-gradient-to-br from-slate-50 via-white to-primary/5"
+        className="relative min-h-[90vh] flex items-center overflow-hidden"
       >
-        {/* Animated background grid */}
-        <div className="absolute inset-0 -z-10">
-          <div className="absolute inset-0 bg-[linear-gradient(to_right,#4f46e508_1px,transparent_1px)] [background-size:32px_32px]"></div>
-          <div className="absolute inset-0 bg-[linear-gradient(to_bottom,#4f46e508_1px,transparent_1px)] [background-size:32px_32px]"></div>
-          <div className="absolute top-1/4 -left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse-soft"></div>
-          <div className="absolute bottom-1/4 -right-1/4 w-96 h-96 bg-accent/10 rounded-full blur-3xl animate-pulse-soft" style={{ animationDelay: '1s' }}></div>
-        </div>
+        {/* Background image */}
+        <div
+          className="absolute inset-0 -z-10 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: `url(${IMAGES.HOME_MONITOR})` }}
+        />
+        {/* Dark overlay for text contrast */}
+        <div className="absolute inset-0 -z-10 bg-slate-900/70" />
+        {/* Subtle gradient for depth */}
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent via-slate-900/50 to-slate-900/80" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
-            {/* Left: Copy */}
-            <div className="flex-1 text-center lg:text-start order-2 lg:order-1 rtl:lg:order-0">
-              <div
-                className={`inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6 transition-all duration-700 ${
-                  isVisible['hero'] ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
-                }`}
-                style={{ transitionDelay: '0ms' }}
-              >
-                <Sparkles size={16} className="animate-pulse" />
-                {t('home.badge')}
-              </div>
-
-              <h1
-                className={`text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight mb-6 max-w-2xl transition-all duration-700 ${
-                  isVisible['hero'] ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-                }`}
-                style={{ transitionDelay: '100ms' }}
-              >
-                {t('home.heroTitle')}{' '}
-                <span className="text-primary bg-clip-text">{t('home.heroHighlight')}</span> {t('home.heroTitleEnd')}
-              </h1>
-
-              <p
-                className={`max-w-xl mx-auto lg:mx-0 text-lg text-slate-600 leading-relaxed mb-10 transition-all duration-700 ${
-                  isVisible['hero'] ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-                }`}
-                style={{ transitionDelay: '200ms' }}
-              >
-                {t('home.heroSubtitle')}
-              </p>
-
-              <div
-                className={`flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8 transition-all duration-700 ${
-                  isVisible['hero'] ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-                }`}
-                style={{ transitionDelay: '300ms' }}
-              >
-                <Link
-                  to="/projects"
-                  className="group px-8 py-4 rounded-xl bg-primary text-white font-semibold text-lg hover:bg-primary-dark transition-all duration-300 shadow-xl shadow-primary/25 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-1 w-full sm:w-auto"
-                >
-                  {t('home.viewOurWork')}
-                  <ArrowRight size={20} className="inline ms-2 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
-                </Link>
-                <Link
-                  to="/contact"
-                  className="px-8 py-4 rounded-xl bg-white border-2 border-slate-200 text-slate-700 font-semibold text-lg hover:border-primary/50 hover:bg-slate-50 transition-all duration-300 w-full sm:w-auto"
-                >
-                  {t('home.contactUs')}
-                </Link>
-              </div>
+          <div className="max-w-2xl">
+            <div
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 text-white/95 text-sm font-semibold mb-6 backdrop-blur-sm transition-all duration-700 ${
+                isVisible['hero'] ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
+              }`}
+              style={{ transitionDelay: '0ms' }}
+            >
+              <Sparkles size={16} className="animate-pulse" />
+              {t('home.badge')}
             </div>
 
-            {/* Right: Logo + Monitor */}
-            <div
-              className={`flex-1 flex flex-col items-center justify-center transition-all duration-1000 rtl:lg:order-1 ${
-                isVisible['hero'] ? 'opacity-100 translate-x-0 scale-100' : 'opacity-0 translate-x-12 scale-95'
+            <h1
+              className={`text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight mb-6 transition-all duration-700 ${
+                isVisible['hero'] ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+              }`}
+              style={{ transitionDelay: '100ms' }}
+            >
+              {t('home.heroTitle')}{' '}
+              <span className="text-indigo-300">{t('home.heroHighlight')}</span> {t('home.heroTitleEnd')}
+            </h1>
+
+            <p
+              className={`text-lg text-slate-200 leading-relaxed mb-10 transition-all duration-700 ${
+                isVisible['hero'] ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
               style={{ transitionDelay: '200ms' }}
             >
-              <div className="relative">
-                <div className="w-48 h-48 md:w-64 md:h-64 flex items-center justify-center mb-6 animate-float">
-                  <img
-                    src={logo}
-                    alt="Mauri-Alpha"
-                    className="w-full h-full rounded-full object-cover drop-shadow-2xl"
-                  />
-                </div>
-                <div className="absolute -inset-4 bg-primary/5 rounded-full blur-2xl -z-10 animate-pulse-soft"></div>
-              </div>
-              <div className="relative max-w-md w-full rounded-2xl overflow-hidden shadow-2xl border border-slate-200/80 bg-white/80 backdrop-blur-sm">
-                <div className="aspect-video overflow-hidden rounded-xl">
-                  <img
-                    src={IMAGES.HOME_MONITOR}
-                    alt={t('home.codeOnMonitor')}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              </div>
+              {t('home.heroSubtitle')}
+            </p>
+
+            <div
+              className={`flex flex-col sm:flex-row items-start gap-4 transition-all duration-700 ${
+                isVisible['hero'] ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+              }`}
+              style={{ transitionDelay: '300ms' }}
+            >
+              <Link
+                to="/projects"
+                className="group px-8 py-4 rounded-xl bg-primary text-white font-semibold text-lg hover:bg-primary-dark transition-all duration-300 shadow-xl shadow-primary/25 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-1 w-full sm:w-auto"
+              >
+                {t('home.viewOurWork')}
+                <ArrowRight size={20} className="inline ms-2 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
+              </Link>
+              <Link
+                to="/contact"
+                className="px-8 py-4 rounded-xl bg-white/15 border-2 border-white/30 text-white font-semibold text-lg hover:bg-white/25 backdrop-blur-sm transition-all duration-300 w-full sm:w-auto"
+              >
+                {t('home.contactUs')}
+              </Link>
             </div>
           </div>
         </div>
