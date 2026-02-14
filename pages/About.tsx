@@ -108,9 +108,9 @@ const About: React.FC = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                   <div className="flex flex-col sm:flex-row items-center gap-6 bg-background-light p-6 rounded-xl border border-slate-100">
-                      <img src={talebAvatar} alt="Taleb Chrif" className="w-24 h-24 rounded-full object-cover shadow-md ring-4 ring-white" />
+                      <img src={talebAvatar} alt="Taleb Cherif" className="w-24 h-24 rounded-full object-cover shadow-md ring-4 ring-white" />
                       <div className="text-center sm:text-start">
-                          <h3 className="text-xl font-bold text-slate-900">Taleb Chriif</h3>
+                          <h3 className="text-xl font-bold text-slate-900">Taleb Cherif</h3>
                           <p className="text-primary font-medium text-sm mb-2">{t('about.frontendEngineer')}</p>
                           <p className="text-slate-600 text-sm leading-relaxed">{t('about.talebBio')}</p>
                       </div>
