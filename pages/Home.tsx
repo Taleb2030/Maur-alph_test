@@ -55,7 +55,7 @@ const Home: React.FC = () => {
         {/* Background image */}
         <div
           className="absolute inset-0 -z-10 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: `url(${IMAGES.HOME_MONITOR})` }}
+          style={{ backgroundImage: `url(${IMAGES.HOME_HERO_BG})` }}
         />
         {/* Dark overlay for text contrast */}
         <div className="absolute inset-0 -z-10 bg-slate-900/70" />

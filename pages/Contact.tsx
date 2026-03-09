@@ -39,7 +39,7 @@ const Contact: React.FC = () => {
                               </div>
                               <div>
                                   <p className="text-sm font-medium text-slate-500">{t('contact.email')}</p>
-                                  <p className="text-slate-900 font-semibold">contact@mauri-alpha.com</p>
+                                  <p className="text-slate-900 font-semibold">maurialpha2024@gmail.com</p>
                                   <p className="text-xs text-slate-400">{t('contact.generalInquiries')}</p>
                               </div>
                           </div>

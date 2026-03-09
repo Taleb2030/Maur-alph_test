@@ -10,7 +10,7 @@ const resources = {
 
 i18n.use(initReactI18next).init({
   resources,
-  lng: typeof window !== 'undefined' ? localStorage.getItem('lang') || 'en' : 'en',
+  lng: typeof window !== 'undefined' ? localStorage.getItem('lang') || 'ar' : 'ar',
   fallbackLng: 'en',
   interpolation: {
     escapeValue: false,
