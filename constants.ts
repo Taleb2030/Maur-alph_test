@@ -1,5 +1,5 @@
 export const IMAGES = {
-  HOME_HERO_BG: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop",
+  HOME_HERO_BG: "https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=2070&auto=format&fit=crop",
   ABOUT_HERO: "https://lh3.googleusercontent.com/aida-public/AB6AXuAHlS3DSNStjI3qZ-9n3TfjdeBCyDZVwSUVv7u_F5n3xaGp_vpB9RZaKIjrf8AZNmP0ZhLZZW2xh6a1_f2oehfVb70vkEEh1uZjnFTU2qiUJxtqJSfQN84xA_Yy4i5qbuFTa5MCsielYole46qy81_Vnm8abMVa3M1ZrSf7QByKo6hIupeyqsCJb8VVIrcKjLf-h0p_FNmhN2E2Mfom7lBuH8lUtS9dlVQ9RzIqgwKeQQ39eTbCd4v1UoCkJp93tp-ILcVkJyeJ0KI",
   TEAM_1: "https://lh3.googleusercontent.com/aida-public/AB6AXuDM4tLYQEnftVt6U4640oXkFzc2pQrHTuUcgujoJK9dqGJpZWXJrYo4HbOh8RCaT6GD2Vx6y_OF0MkKjzeZwFcSHVJsGmb1Qfbu6sF7s69wJ3GawzWYj7K4_LQBooSq1zdZXEltanHEjosDURq7USZ9h6muqkQM-tyZo4lXxnDdPgpRRMiWMnszr5-oCOikh_iKEXkEvHdvDmTu1_imv8WceprAETNZGp3NzpV9q8M33mNq3I4ljtpO7X8MCuont9a_u4-7etF4COg",
   TEAM_2: "https://lh3.googleusercontent.com/aida-public/AB6AXuCGH_y0uRwFJcbZwFVkETSBJNct9KFHrT7DRBqHrll4ZcvLsXun9Ql-okHQcudgd-z68wh-019n1orHx-_O5z-vsJoLnM6HmqetZTQH3d0cjYSNtYWKK8WJ96_gPHprqa33cQj2K-1GmErsRHG9vBhNcwISm19aRni-frpqWWukoVQ1d7eDWHVjmWBX_UL1mST0IQuBA5WDBtf_rhDLL-RTpBdtydp5RtBfapU6dsFSZ4WBD11jL--2IrK78wqjv7kKelXFd7C7UUM",

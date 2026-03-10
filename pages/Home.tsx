@@ -47,20 +47,31 @@ const Home: React.FC = () => {
 
   return (
     <>
-      {/* Hero Section - BG image */}
+      {/* Hero Section - Programming / software engineering vibe */}
       <section
         id="hero"
         className="relative min-h-[90vh] flex items-center overflow-hidden"
       >
-        {/* Background image */}
+        {/* Background: code on monitor - software engineering */}
         <div
           className="absolute inset-0 -z-10 bg-cover bg-center bg-no-repeat"
           style={{ backgroundImage: `url(${IMAGES.HOME_HERO_BG})` }}
         />
-        {/* Dark overlay for text contrast */}
-        <div className="absolute inset-0 -z-10 bg-slate-900/70" />
+        {/* Soft overlay - keeps image visible, good for text */}
+        <div className="absolute inset-0 -z-10 bg-slate-900/40" />
+        {/* Indigo/purple gradient - tech brand feel */}
+        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-primary/25 via-transparent to-accent/20" />
         {/* Subtle gradient for depth */}
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent via-slate-900/50 to-slate-900/80" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent via-slate-900/15 to-slate-900/45" />
+        {/* Subtle grid overlay - code/IDE aesthetic */}
+        <div
+          className="absolute inset-0 -z-10 opacity-[0.08]"
+          style={{
+            backgroundImage: `linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px)`,
+            backgroundSize: '24px 24px',
+          }}
+        />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
           <div className="max-w-2xl">
